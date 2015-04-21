@@ -1,0 +1,14 @@
+## Overview
+
+This script handles all the data loading and caching for CONTENTdm. The flow of the script is:
+1. Check the age of the cache file.
+2. If it is still valid, read it's contents and output them.
+3. If it is invalid, load new data.
+
+## Functions
+
+#### checkCacheAge()
+Reads the age of the cache file and return true if it is less than _1 week_ old.
+
+#### loadData( fields )
+Takes an array of field names and loads entries from the database. If there are more than 5 field names, run **getEntries()** multiple times and combine. Processes data into JSON format then sends JSON to output and saves as a new cache file.
