@@ -9,7 +9,8 @@ Data is loaded directly from the CONTENTdm database using a PHP script that acce
 ## Code Basics
 Mapping will be done through a standard Leaflet implementation with the clustering plugin. All map points will link _both ways_ to corresponding entries in the timeline. To ensure the map is easily re-deployable, all database specific parameters (end-points, fields, etc) should be stored as vars outside of functions where they can be quickly modified.
 
-Two global variables will be used to keep the namespace under control:  
-`ServerVars`  
-`AppVars`  
+Three global variables will be used to keep the namespace under control:  
+`ServerVars` - All server side variables should be stored here (e.g. end-points, fields, etc...)  
+`AppVars` - Application variables should be stored here (e.g. map, window.height, etc...)
+`DataVars` - Actual data variables should be stored here  
 Every variable that is needed outside of any one function should be stored under one of these two globals.
