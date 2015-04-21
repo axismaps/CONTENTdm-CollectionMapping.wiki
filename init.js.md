@@ -1,5 +1,7 @@
 #### init()
 
+#### loadData()
+
 #### resize()
 
 #### showIntro()
