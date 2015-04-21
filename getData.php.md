@@ -18,13 +18,13 @@ Array of entry objects
 ```json
 [
   {
-    title : "...",
-    description : "...",
-    year : 9999,
-    tags : [ "a", "b", "c" ],
-    format : "...",
-    url : "http://...",
-    location : "..."
+    "title" : "...",
+    "description" : "...",
+    "year" : 9999,
+    "tags" : [ "a", "b", "c" ],
+    "format" : "...",
+    "url" : "http://...",
+    "location" : "..."
   },
   {
      ...
