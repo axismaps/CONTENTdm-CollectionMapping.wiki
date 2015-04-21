@@ -18,8 +18,8 @@ Takes an array of field names and loads entries from the database. If there are 
 Array of entry objects
 ```json
 {
-  "tags" : [ "a", "b", "c", "d" ], // list of all tags used
-  "formats" : [ "z", "y", "x" ], // list of all formats used
+  "tags" : [ "a", "b", "c", "d" ],
+  "formats" : [ "z", "y", "x" ],
   "minYear" : 1111,
   "maxYear" : 9999,
   "entries" : [
