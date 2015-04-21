@@ -1,0 +1,5 @@
+#### initSearch()
+
+#### search()
+
+#### displayResults()
