@@ -1,9 +1,10 @@
 ## Overview
 
 This script handles all the data loading and caching for CONTENTdm. The flow of the script is:
+
 1. Check the age of the cache file.
 2. If it is still valid, read it's contents and output them.
-3. If it is invalid, load new data.
+3. If it is invalid, load / process new data.
 
 ## Functions
 
@@ -16,17 +17,24 @@ Takes an array of field names and loads entries from the database. If there are 
 ## JSON Output
 Array of entry objects
 ```json
-[
-  {
-    "title" : "...",
-    "description" : "...",
-    "year" : 9999,
-    "tags" : [ "a", "b", "c" ],
-    "format" : "...",
-    "url" : "http://...",
-    "location" : "..."
-  },
-  {
-     ...
-  }
-]
+{
+  "tags" : [ "a", "b", "c", "d" ], // list of all tags used
+  "formats" : [ "z", "y", "x" ], // list of all formats used
+  "minYear" : 1111,
+  "maxYear" : 9999,
+  "entries" : [
+    {
+      "title" : "...",
+      "description" : "...",
+      "year" : 9999,
+      "tags" : [ "a", "b", "c" ],
+      "format" : "...",
+      "url" : "http://...",
+      "location" : "..."
+    },
+    {
+      ...
+    }
+  ]
+}
+```
