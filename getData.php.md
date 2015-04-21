@@ -12,3 +12,21 @@ Reads the age of the cache file and return true if it is less than _1 week_ old.
 
 #### loadData( fields )
 Takes an array of field names and loads entries from the database. If there are more than 5 field names, run **getEntries()** multiple times and combine. Processes data into JSON format then sends JSON to output and saves as a new cache file.
+
+## JSON Output
+Array of entry objects
+```json
+[
+  {
+    title : "...",
+    description : "...",
+    year : 9999,
+    tags : [ "a", "b", "c" ],
+    format : "...",
+    url : "http://...",
+    location : "..."
+  },
+  {
+     ...
+  }
+]
