@@ -4,3 +4,9 @@
 * **URL Endpoint:** https://server15963.contentdm.oclc.org
 * **Project Alias:** p15963coll18
 
+## Loading Entries
+All entries can be loaded using the query function like: https://server15963.contentdm.oclc.org/dmwebservices/index.php?q=dmQuery/p15963coll18/0/title!subjec/title/1024/1/0/0/0/0/0/0/json
+
+The first **0** loads all entries. The **title!subjec** section is a **!** separated list of column names (with a maximum of 5). The query will return a maximum of 1024 entires.
+
+
