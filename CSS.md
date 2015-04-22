@@ -2,3 +2,10 @@ The CSS is divided into two sections, `layout` and `styling`. `layout.css` is fo
 
 * layout.css - layout for map, sidebar, pictures, etc...
 * style.css - actual styling including font-sizes, colors, etc...
+
+Each file is divided into areas based on functionality.
+
+    /* General */
+    /* Sidebar */
+    /* Map */
+    /* Details area */
