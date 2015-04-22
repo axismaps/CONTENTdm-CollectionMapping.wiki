@@ -9,3 +9,4 @@ Each file is divided into areas based on functionality.
     /* Sidebar */
     /* Map */
     /* Details area */
+    /* Lightbox */
