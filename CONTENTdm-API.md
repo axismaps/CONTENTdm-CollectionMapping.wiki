@@ -12,4 +12,8 @@ All entries can be loaded using the query function like: https://server15963.con
 
 The first **0** loads all entries. The **title!subjec** section is a **!** separated list of column names (with a maximum of 5). The query will return a maximum of 1024 entires.
 
+https://server15963.contentdm.oclc.org/dmwebservices/index.php?q=dmQuery/p15963coll18/0/title!subjec!Date!covera/title/1024/1/0/0/0/0/0/0/json
+
+This one loads in date and location as well.
+
 ## Getting Images
