@@ -9,17 +9,18 @@ This script handles all the data loading and caching for CONTENTdm. The flow of 
 ## Functions
 
 #### checkCacheAge()
-Reads the age of the cache file and return true if it is less than _1 week_ old.
+Reads the age of the cache file and return `false` if it is less than _1 week_ old.
 
-#### loadData( fields )
-Takes an array of field names and loads entries from the database via cURL. If there are more than 5 field names, run cURL multiple times and combine. Processes data into JSON format then sends JSON to output and saves as a new cache file.
+#### loadData()
+Gets array of field names from the `$_REQUEST` object and loads entries from the database via cURL. If there are more than 5 field names, run cURL multiple times and combine. Writes server response to a `temp.json` file.
 
-#### processData( data )
-Takes data loaded and processes into JSON. Also gets metadata including:
+#### processData()
+Reads the `temp.json` file. Processes it into usable form including compiling metadata (see below) and writes it to `data.json`. Also deletes the `temp.json` file when finished.
 
-1. List of possible tags that appear in at least 5 entries
-2. List of possible formats that appear in at least 5 entries
-3. Min / max year
+Metadata:  
+1. List of possible tags that appear in at least 5 entries  
+2. List of possible formats that appear in at least 5 entries  
+3. Min / max year  
 
 ## JSON Output
 Array of entry objects
