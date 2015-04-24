@@ -7,11 +7,14 @@ Sets up the initial state of the sidebar
 All the various navigation events for the sidebar
 
 #### initFilters()
+Initializes the various parts of the Filters sidebar
 
 #### initTags()
+Initializes the various parts of the Tags sidebar
 
 #### initSummary()
+Initializes the Summary sidebar
 
 #### initAbout()
-
+Initializes the event that opens the lightbox displaying the About section
 #### filter()
