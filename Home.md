@@ -21,7 +21,7 @@ Three global variables will be used to keep the namespace under control:
 Every variable that is needed outside of any one function should be stored under one of these three globals (e.g. an `index` variable for a `map` function doesn't need to go in a global)
 
 ## Design Basics
-NAVIGATION
+NAVIGATION  
 In the navigation scheme, there are two main controls for changing the map and timeline: All Docs and Reports. The map and timeline are always showing either All Documents or a single Report. The active red background color indicates what is being shown.
 
 Depending on what is being shown, there are several secondary options that appear below the divider. All Docs can be filtered using Filters and Tags. Within Filters and Tags the relationship is OR. Between it is AND. The number of active filters and tags is displayed as a count. Reports cannot be filtered, but there is a “Summary” option to view the report introduction in a lightbox. A white icon and text indicate when mousing over the secondary options as well as when they are active.
