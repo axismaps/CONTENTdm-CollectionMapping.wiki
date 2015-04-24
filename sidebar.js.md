@@ -6,6 +6,12 @@ Sets up the initial state of the sidebar
 #### sidebarEvents()
 All the various navigation events for the sidebar
 
+#### allDocs()
+Sets everything back to the defaults
+
+#### initReports()
+Initializes the Reports sidebar
+
 #### initFilters()
 Initializes the various parts of the Filters sidebar
 
