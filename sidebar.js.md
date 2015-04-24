@@ -8,7 +8,7 @@ All the various navigation events for the sidebar
 
 #### initTags()
 
-#### initsSummary()
+#### initSummary()
 
 #### initAbout()
 
