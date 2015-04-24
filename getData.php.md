@@ -9,7 +9,7 @@ This script handles all the data loading and caching for CONTENTdm. The flow of 
 ## Functions
 
 #### checkCacheAge()
-Reads the age of the cache file and return `false` if it is less than _1 week_ old.
+Reads the age of the cache file and return `false` if it doesn't exist or is less than _1 week_ old.
 
 #### loadData()
 Gets array of field names from the `$_REQUEST` object and loads entries from the database via cURL. If there are more than 5 field names, run cURL multiple times and combine. Writes server response to a `temp.json` file.
