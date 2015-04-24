@@ -19,3 +19,11 @@ Three global variables will be used to keep the namespace under control:
 `AppVars` _- Application variables should be stored here (e.g. map, window.height, etc...)_
 `DataVars` _- Actual data variables should be stored here_  
 Every variable that is needed outside of any one function should be stored under one of these three globals (e.g. an `index` variable for a `map` function doesn't need to go in a global)
+
+## Design Basics
+NAVIGATION
+In the navigation scheme, there are two main controls for changing the map and timeline: All Docs and Reports. The map and timeline are always showing either All Documents or a single Report. The active red background color indicates what is being shown.
+
+Depending on what is being shown, there are several secondary options that appear below the divider. All Docs can be filtered using Filters and Tags. Within Filters and Tags the relationship is OR. Between it is AND. The number of active filters and tags is displayed as a count. Reports cannot be filtered, but there is a “Summary” option to view the report introduction in a lightbox. A white icon and text indicate when mousing over the secondary options as well as when they are active.
+
+At the very bottom is an “About” option that opens up a lightbox with information about the project as a whole.
