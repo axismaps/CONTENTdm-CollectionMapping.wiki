@@ -3,6 +3,10 @@
 2. Student involvement through reports
 3. Easily re-deployable to other CONTENTdm instances
 
+## Various Docs and Links about the project
+[Notes - denison_notes.rtf](https://axismaps.slack.com/files/ben/F044D1TTL/denison_notes.rtf)
+[Design Final - axismaps.github.io/denison/final/#1](http://axismaps.github.io/denison/final/#1)
+
 ## Data Basics
 Data is loaded directly from the CONTENTdm database using a PHP script that accesses the [API](http://www.contentdm.org/help6/custom/customize2a.asp) via cURL and caches the result in a JSON file for a set period of time. This should minimize the impact on their database and allow some server-side processing of data that is retrieved.
 
