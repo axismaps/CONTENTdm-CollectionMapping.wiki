@@ -1,5 +1,0 @@
-#### initFilters()
-
-#### initTags()
-
-#### filter()
