@@ -3,3 +3,6 @@ The filter function grabs `DataVars.data` and filters it based on the parameters
 
 #### update()
 Any piece of the app that needs updating after the filter function is run (or any other function is run) is called here.
+
+#### sortByDate()
+Takes `DataVars.filteredData` and sorts it by `entries.date.year`
