@@ -7,6 +7,9 @@
 ## Fields
 All the fields in the collection can be seen by visiting: https://server15963.contentdm.oclc.org/dmwebservices/index.php?q=dmGetCollectionFieldInfo/p15963coll18/json
 
+Here's an example of all the fields for a single entry:  
+https://server15963.contentdm.oclc.org/dmwebservices/index.php?q=dmGetItemInfo/p15963coll18/105/json
+
 ## Loading Entries
 All entries can be loaded using the query function like: https://server15963.contentdm.oclc.org/dmwebservices/index.php?q=dmQuery/p15963coll18/0/title!subjec/title/1024/1/0/0/0/0/0/0/json
 
