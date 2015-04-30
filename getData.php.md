@@ -30,6 +30,13 @@ Array of entry objects
   "formats" : [ "z", "y", "x" ],
   "minYear" : 1111,
   "maxYear" : 9999,
+  "headers" : [
+    {
+      "subjec" : "Subject",
+      "covera" : "Location",
+      ...
+    }
+  ],
   "entries" : [
     {
       "title" : "...",
