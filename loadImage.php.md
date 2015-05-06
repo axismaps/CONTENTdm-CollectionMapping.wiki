@@ -1,5 +1,5 @@
 Call this page to load any image from the server. It takes 3 variables.  
-`id`: *Required* id/pointer of the image to be loaded  
+`id`: **Required** id/pointer of the image to be loaded  
 `size`: Should be 'full' or 'small'. Defaults to 'full'.   
 `page`: Refers to the page number for pdfs. Defaults to 0. All jpgs are 0.  
 
