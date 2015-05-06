@@ -24,3 +24,6 @@ Initializes the Summary sidebar
 #### initAbout()
 Initializes the event that opens the lightbox displaying the About section
 #### filter()
+
+#### getIcons( iconText )  
+Matches iconText with an icon to show next to it. Returns an html string. Defaults to the font-awesome file-o icon.
