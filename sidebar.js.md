@@ -26,4 +26,4 @@ Initializes the event that opens the lightbox displaying the About section
 #### filter()
 
 #### getIcons( iconText )  
-Matches iconText with an icon to show next to it. Returns an html string. Defaults to the font-awesome file-o icon.
+Matches iconText with an icon from `csv/icons.csv` to show next to it. Returns an html string. The default is specified in the CSV file.
