@@ -10,5 +10,11 @@ Custom sorting function for Typeahead. Returns a object with 3 values:
 }
 ```
 
-#### displayResults()
+#### noResults( query )
+Returns a _"No Results"_ div for display to the user.
+
+#### renderSuggestion( query )
+Renders the suggestions for the query.
+
+#### displayResults( suggestion )
 Changes the `selectedPoint` on the map and moves the timeline to the appropriate year.
