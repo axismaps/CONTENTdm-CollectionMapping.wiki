@@ -39,4 +39,4 @@ Several files needs permissions set before they can run properly.
 `service apache2 restart` - Restart the server.
 
 #### 7. Test page
-Go the web server address using your browser and test that everything is working. You can delete `php/cache/xx.jpg` (where xx is any number - 37 is the first picture in the timeline so that's a good one to check) to test that Imagick is running properly. If you get a `500 Internal Server error` in the console, then there is something wrong with the permissions. 
+Go the web server address using your browser and test that everything is working. You can delete `php/cache/xx.jpg` (where xx is any number - 37 is the first picture in the timeline so that's a good one to check) to test that Imagick is running properly. If the picture eventually shows even though you deleted it, it is working properly. If you get a `500 Internal Server error` in the console, then there is something wrong with the permissions. 
