@@ -19,7 +19,7 @@ Upload the application files (except for `.git` folder, `.gitignore` and `.gitmo
 #### 4. Install and run bower  
 Install the packages required for bower:  
 `sudo apt-get install nodejs`  
-`sudo apt-get install npm`
+`sudo apt-get install npm`  
 `sudo apt-get install git`    
 `sudo npm install -g bower`  
 `ln -s /usr/bin/nodejs /usr/bin/node` - this creates a symbolic link between the word nodejs and node. Node is another package that is used for radio. NodeJS is the one we want, but Bower only understands "node" commands.  
