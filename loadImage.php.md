@@ -1,4 +1,4 @@
-Call this page to load any image from the server. It takes 3 URL variables.  
+Call this page to load any image from the server. It takes 2 URL variable.  
 `id`: **Required** id/pointer of the image to be loaded  
 `size`: Should be 'full' or 'small'. Defaults to 'full'.    
 
