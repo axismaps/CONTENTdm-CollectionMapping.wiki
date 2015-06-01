@@ -23,6 +23,9 @@ Metadata:
 2. List of possible formats that appear in at least 5 entries  
 3. Min / max year  
 
+#### checkLocation( $name )
+Checks the list of locations in `csv/locations.csv` for `$name` and returns a lat/lng to the requesting function. If the `$name` is not found, then it attempts to geolocate it using the `open.mapquestapi.com` service. The result is then added to the `locations.csv` file for caching.
+
 ## JSON Output
 Array of entry objects
 ```json
