@@ -32,7 +32,8 @@ Navigate to the app folder:
 #### 5. Set proper permissions
 Several files needs permissions set before they can run properly.  
 `cd /var/www/html` - navigate to the main folder of the application  
-`sudo chmod 777 -R php` - this makes the entire php folder have read/write/execute permissions  
+`sudo chown -R www-data:www-data php` - sets the owner/group of the php folder to the webserver
+`sudo chmod -R 755 php` - set the php folder permissions correctly for the app  
 
 #### 6. Restart the server
 `service apache2 restart` - Restart the server.
