@@ -21,8 +21,5 @@ PHP script supports the following variables:
 `force` : boolean - if true, force a refresh of the cache  
 `collection` : string - the collection that the PHP script will query - should be set to 'p15963coll18' for the Burma Missionaries project
 
-
-
-
-
-#### showIntro()
+#### `getAcrobatInfo = function()`
+This function determines whether the user can view pdf files in their browser (some tablet users can't) and returns information about the browser, whether acrobat is installed, and the version if it is.
