@@ -1,5 +1,0 @@
-#### drawEntry()
-
-#### selectEntry()
-
-#### expandEntry()
