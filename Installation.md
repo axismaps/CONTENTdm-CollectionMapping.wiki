@@ -27,7 +27,7 @@ Install the packages required for bower:
 
 Navigate to the app folder:  
 `cd /var/www/html`  
-`bower install` - if you get an error complaining about sudo, run this command: `bower install --allow-root`  
+`bower install` - _Note:_ if you get an error complaining about sudo, run this command instead: `bower install --allow-root`  
 
 #### 5. Set proper permissions
 Several files needs permissions set before they can run properly.  
@@ -37,3 +37,6 @@ Several files needs permissions set before they can run properly.
 
 #### 6. Restart the server
 `service apache2 restart` - Restart the server.
+
+#### 7. Test page
+Go the web server address using your browser and test that everything is working. You can delete `php/cache/xx.jpg` (where xx is any number - 37 is the first picture in the timeline so that's a good one to check) to test that Imagick is running properly. If you get a `500 Internal Server error` in the console, then there is something wrong with the permissions. 
