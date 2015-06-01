@@ -29,3 +29,11 @@ Install the packages required for bower:
 Navigate to the app folder:  
 `cd /var/www/html`  
 `bower install` - if you get an error complaining about sudo, run this command: `bower install --allow-root`  
+
+#### 5. Set proper permissions
+Several files needs permissions set before they can run properly.  
+`cd /var/www/html` - navigate to the main folder of the application  
+`sudo chmod 777 -R php` - this makes the entire php folder have read/write/execute permissions  
+
+#### 6. Restart the server
+`service apache2 restart` - Restart the server.
