@@ -11,3 +11,4 @@ Each file is divided into areas based on functionality.
     /* Map */
     /* Details area */
     /* Lightbox */
+    //...etc
