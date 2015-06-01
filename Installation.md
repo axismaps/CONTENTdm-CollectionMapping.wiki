@@ -13,7 +13,6 @@ Then restart the server with:
 `service apache2 restart`  
 
 #### 3. Upload app to server  
-(_Transfer from Github instead??_)  
 Upload the application files (except for `.git` folder, `.gitignore` and `.gitmodules` files, and the `bower_components` folder) to `/var/www/html/` using an FTP program.  
 
 #### 4. Install and run bower  
