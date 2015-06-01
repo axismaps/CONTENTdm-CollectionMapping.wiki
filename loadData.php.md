@@ -2,17 +2,18 @@
 
 This script handles all the data loading and caching for CONTENTdm. The flow of the script is:
 
-1. Check the age of the cache file.
-2. If it is still valid, read it's contents and output them.
-3. If it is invalid, load / process new data.
+1. Loads and stores the field names and alias's located in `csv/fields.csv`
+2. Check the age of the cache file.
+3. If it is still valid, read it's contents and output them.
+4. If it is invalid, load / process new data.
 
 ## Functions
 
 #### checkCacheAge()
 Reads the age of the cache file and return `false` if it doesn't exist or is less than _1 week_ old.
 
-#### loadData()
-Gets array of field names from the `$_REQUEST` object and loads entries from the database via cURL. If there are more than 5 field names, run cURL multiple times and combine. Writes server response to a `temp.json` file.
+#### loadData( $fields )
+Pass in array of field names and loads entries from the database via cURL. If there are more than 5 field names, run cURL multiple times and combine. Writes server response to a `temp.json` file. Then calls `processData()`.
 
 #### processData()
 Reads the `temp.json` file. Processes it into usable form including compiling metadata (see below) and writes it to `data.json`. Also deletes the `temp.json` file when finished.
