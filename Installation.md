@@ -1,10 +1,31 @@
-This guide assumes you are starting from a fresh LAMP install and can both FTP to the file directory and can run commands on the web server.
+This guide assumes you are starting from a fresh LAMP install and can both FTP to the file directory and can run commands on the web server.  
 
-#### 1. Installing Imagick
+#### 1. Update  
+Make sure everything is updated with:  
+`sudo apt-get update && sudo apt-get upgrade`  
+
+#### 2. Installing Imagick  
 Run the following commands:  
 `sudo apt-get install imagemagick`  
 `sudo apt-get install php5-imagick`  
 
 Then restart the server with:  
-`service apache2 restart`
+`service apache2 restart`  
 
+#### 3. Upload app to server  
+(_Transfer from Github instead??_)  
+Upload the application files (except for `.git` folder, `.gitignore` and `.gitmodules` files, and the `bower_components` folder) to `/var/www/html/` using an FTP program.  
+
+#### 4. Install and run bower  
+Install the packages required for bower:  
+`sudo apt-get install nodejs`  
+`sudo apt-get install npm`
+`sudo apt-get install git`    
+`sudo npm install -g bower`  
+`ln -s /usr/bin/nodejs /usr/bin/node` - this creates a symbolic link between the word nodejs and node. Node is another package that is used for radio. NodeJS is the one we want, but Bower only understands "node" commands.  
+
+`bower -version` - check to see if bower is installed and running correctly. You should get a version number.  
+
+Navigate to the app folder:  
+`cd /var/www/html`  
+`bower install` - if you get an error complaining about sudo, run this command: `bower install --allow-root`  
