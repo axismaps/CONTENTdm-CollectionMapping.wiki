@@ -30,10 +30,11 @@ Navigate to the app folder:
 `bower install` - _Note:_ if you get an error complaining about sudo, run this command instead: `bower install --allow-root`  
 
 #### 5. Set proper permissions
-Several files needs permissions set before they can run properly.  
-`cd /var/www/html` - navigate to the main folder of the application  
-`sudo chown -R www-data:www-data php` - sets the owner/group of the php folder to the webserver  
-`sudo chown -R www-data:www-data csv` - sets the owner/group of the csv folder to the webserver  
+Several files needs permissions set before they can run properly. Set the owner of the `php` and `csv` directories to the webserver:
+```
+sudo chown -R www-data:www-data php
+sudo chown -R www-data:www-data csv
+```
 
 #### 6. Restart the server
 `service apache2 restart` - Restart the server.
