@@ -45,7 +45,7 @@ Then run it while in the cloned directory:
 ```
 cd /var/www/html/
 rm *
-sudo cp ?? /var/www/html/
+cp -r /usr/?? /var/www/html/
 ```
 
 #### 8. Set proper permissions
