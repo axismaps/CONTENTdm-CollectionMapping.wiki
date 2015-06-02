@@ -1,11 +1,22 @@
 There are two ways to install this application on your server. The first is simpler but requires a server with Imagick already installed and configured. The second is more complicated but starts from scratch.
 
+## 1. Pre-built Binary
+
+#### 1. Download
+Download the latest release as a prebuilt binary from [here](https://github.com/axismaps/denison/releases). Choose `public.zip`.
+
+#### 2. Extract and Upload
+Extract the zip file and upload to the web-server using an FTP program. The destination should be `/var/www/html`.
+
+#### 3. Change permissions
+Both the `php` and `csv` folder need different permissions in order to run properly. Change the owner/group to `www-data:www-data` for each of those folders.
+
 
 ## 2. Starting from scratch
 
 This section assumes you know how to run commands on the web server.
 
-#### 1. Install a fresh Ubuntu LAMP server
+#### 1. Install Ubuntu (the latest LTS version) on a server  
 
 #### 2. Update  
 Make sure everything is updated with:  
@@ -13,7 +24,9 @@ Make sure everything is updated with:
 
 #### 3. Installing required software
 Run the following commands:  
-`sudo apt-get install imagemagick php5-imagick nodejs npm git`
+`sudo apt-get install apache2 imagemagick php5-imagick nodejs npm git`
+
+You can check that the web-server was successfully installed by going to the IP address of your web-server. You should see the **Apache2 Ubuntu Default Page**.
 
 #### 4. Clone app on server (home directory)
 Navigate to the home directory and clone the code from Github right to the server
