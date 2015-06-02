@@ -8,8 +8,12 @@ Make sure everything is updated with:
 Run the following commands:  
 `sudo apt-get install imagemagick php5-imagick nodejs npm git`
 
-#### 3. Upload app to server  
-Upload the application files (except for `.git` folder, `.gitignore` and `.gitmodules` files, and the `bower_components` folder) to `/var/www/html/` using an FTP program.  
+#### 3. Clone app on server
+Navigate to the web directory and clone the code from Github right to the server
+```
+cd /var/www/html/
+git clone https://github.com/axismaps/denison.git
+```
 
 #### 4. Install and run bower  
 Install the packages required for bower: 
