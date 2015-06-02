@@ -55,6 +55,10 @@ Install Gulp:
 
 `npm install gulp`
 
+Install all the dependencies:
+
+`npm install`
+
 Then run it while in the cloned directory:
 
 `gulp`
@@ -63,7 +67,7 @@ Then run it while in the cloned directory:
 ```
 cd /var/www/html/
 rm *
-cp -r /usr/?? /var/www/html/
+cp -r /home/public/. /var/www/html
 ```
 
 #### 8. Set proper permissions
