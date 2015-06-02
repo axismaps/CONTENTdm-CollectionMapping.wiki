@@ -25,8 +25,6 @@ Install the packages required for bower:
 
 `bower -version` - check to see if bower is installed and running correctly. You should get a version number.  
 
-Navigate to the app folder:  
-`cd /var/www/html`  
 `bower install` - _Note:_ if you get an error complaining about sudo, run this command instead: `bower install --allow-root`  
 
 #### 5. Set proper permissions
