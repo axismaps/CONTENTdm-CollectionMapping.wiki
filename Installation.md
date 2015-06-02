@@ -17,7 +17,7 @@ Both the `php` and `csv` folder need different permissions in order to run prope
 This section assumes you know how to run commands on the web server.
 
 #### 1. Install Ubuntu (the latest LTS version) on a server  
-Install  
+Install Ubuntu on the server.
 
 Install the apache web-server:
 
