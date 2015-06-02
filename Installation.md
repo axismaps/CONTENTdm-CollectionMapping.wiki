@@ -17,6 +17,12 @@ Both the `php` and `csv` folder need different permissions in order to run prope
 This section assumes you know how to run commands on the web server.
 
 #### 1. Install Ubuntu (the latest LTS version) on a server  
+Install  
+
+Install the apache web-server
+`sudo apt-get install apache2`
+
+You can check that the web-server was successfully installed by going to the IP address of your web-server. You should see the **Apache2 Ubuntu Default Page**.
 
 #### 2. Update  
 Make sure everything is updated with:  
@@ -24,9 +30,7 @@ Make sure everything is updated with:
 
 #### 3. Installing required software
 Run the following commands:  
-`sudo apt-get install apache2 imagemagick php5-imagick nodejs npm git`
-
-You can check that the web-server was successfully installed by going to the IP address of your web-server. You should see the **Apache2 Ubuntu Default Page**.
+`sudo apt-get install imagemagick php5-imagick nodejs npm git`
 
 #### 4. Clone app on server (home directory)
 Navigate to the home directory and clone the code from Github right to the server
