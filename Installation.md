@@ -53,7 +53,7 @@ Install the packages required for bower:
 #### 6. Install and run Gulp
 Install Gulp:
 
-`sudo npm install -g gulp`
+`npm install gulp`
 
 Then run it while in the cloned directory:
 
