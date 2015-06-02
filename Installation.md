@@ -8,9 +8,6 @@ Make sure everything is updated with:
 Run the following commands:  
 `sudo apt-get install imagemagick php5-imagick nodejs npm git`
 
-Then restart the server with:  
-`service apache2 restart`  
-
 #### 3. Upload app to server  
 Upload the application files (except for `.git` folder, `.gitignore` and `.gitmodules` files, and the `bower_components` folder) to `/var/www/html/` using an FTP program.  
 
