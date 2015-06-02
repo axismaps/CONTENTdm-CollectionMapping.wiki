@@ -1,4 +1,4 @@
-This guide assumes you are starting from a fresh LAMP install and can both FTP to the file directory and can run commands on the web server.  
+This guide assumes you are starting from a fresh Ubuntu LAMP install and can run commands on the web server.  
 
 #### 1. Update  
 Make sure everything is updated with:  
