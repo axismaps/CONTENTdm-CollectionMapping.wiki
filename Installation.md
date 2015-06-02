@@ -18,7 +18,9 @@ git clone https://github.com/axismaps/denison.git .
 
 #### 4. Install and run bower  
 Install the packages required for bower: 
-`sudo npm install -g bower`  
+
+`sudo npm install -g bower`
+
 `ln -s /usr/bin/nodejs /usr/bin/node` - this creates a symbolic link between the word nodejs and node. Node is another package that is used for radio. NodeJS is the one we want, but Bower only understands "node" commands.  
 
 `bower -version` - check to see if bower is installed and running correctly. You should get a version number.  
