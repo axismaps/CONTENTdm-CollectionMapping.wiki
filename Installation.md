@@ -19,7 +19,8 @@ This section assumes you know how to run commands on the web server.
 #### 1. Install Ubuntu (the latest LTS version) on a server  
 Install  
 
-Install the apache web-server
+Install the apache web-server:
+
 `sudo apt-get install apache2`
 
 You can check that the web-server was successfully installed by going to the IP address of your web-server. You should see the **Apache2 Ubuntu Default Page**.
