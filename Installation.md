@@ -9,7 +9,7 @@ Download the latest release as a prebuilt binary from [here](https://github.com/
 Extract the zip file and upload to the web-server using an FTP program. The destination should be `/var/www/html`.
 
 #### 3. Change permissions
-Both the `php` and `csv` folder need different permissions in order to run properly. Change the owner/group to `www-data:www-data` for each of those folders. This needs to be done from the command line on the server - see step 8 below.
+Both the `php` and `csv` folder need different permissions in order to run properly. Change the owner/group to `www-data:www-data` for each of those folders. This needs to be done from the command line on the server - see [step 8](https://github.com/axismaps/denison/wiki/Installation#8-set-proper-permissions) below.
 
 
 ## 2. Starting from scratch
