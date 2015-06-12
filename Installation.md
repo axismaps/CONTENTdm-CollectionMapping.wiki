@@ -34,7 +34,7 @@ Run the following commands:
 `sudo apt-get install imagemagick php5-imagick nodejs npm git`
 
 #### 4. Clone app on server (home directory)
-Navigate to the home directory and clone the code from Github right to the server
+Navigate to the home directory and clone the code from Github right to the server. *Note the trailing period*
 ```
 cd /home/
 git clone https://github.com/axismaps/denison.git .
