@@ -69,7 +69,7 @@ Then run it while in the cloned directory:
 ```
 cd /var/www/html/
 rm *
-cp -r /home/public/. /var/www/html
+cp -r ~/denison/public/. /var/www/html
 ```
 
 #### 8. Set proper permissions
