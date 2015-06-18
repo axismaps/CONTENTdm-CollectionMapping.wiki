@@ -37,7 +37,8 @@ Run the following commands:
 Navigate to the home directory and clone the code from Github right to the server. *Note the trailing period*
 ```
 cd /home/
-git clone https://github.com/axismaps/denison.git .
+git clone https://github.com/axismaps/denison.git
+cd denison
 ```
 
 #### 5. Install and run bower  
