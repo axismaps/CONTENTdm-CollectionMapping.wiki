@@ -55,7 +55,7 @@ Install the packages required for bower:
 #### 6. Install and run Gulp
 Install Gulp:
 
-`npm install gulp`
+`npm install -g gulp`
 
 Install all the dependencies:
 
