@@ -36,6 +36,8 @@ Update/change the `csv/chronology.csv` file to reflect the new project
 #### 5. Update fields.csv to match server
 Get the list of potential fields by going to this the following web address, but changing COLLECTIONALIAS to the new collection number. [https://server15963.contentdm.oclc.org/dmwebservices/index.php?q=dmGetCollectionFieldInfo/COLLECTIONALIAS/json](https://server15963.contentdm.oclc.org/dmwebservices/index.php?q=dmGetCollectionFieldInfo/p15963coll18/json)
 
+You will also need to update the `php/loadData.php` file as well. This can get complicated. All the php fields need to match the server fields exactly. 
+
 #### 6. Delete contents of/update contents locations.csv
 Delete the contents of `csv/locations.csv`.
 
