@@ -1,13 +1,13 @@
 Switching the app to a different content server requires several steps.
 
 #### 1. Replace code with new information
-** index.html **
-Line 6 - HTML header - the snippet of text that shows up in the tab
+**index.html**  
+Line 6 - HTML header - the snippet of text that shows up in the tab  
 Line 29 - title and subtitle
-** js/init.js**  
-Line 9 - collectionAlias should be set to the collection number of the server - e.g. for the missionaries project, this number is _p15963coll18_.
+
+**js/init.js**   
+Line 9 - collectionAlias should be set to the collection number of the server - e.g. for the missionaries project, this number is _p15963coll18_.  
 Lines 12-15 - mapBounds - set the maximum mapBounds here. If the entire world is wanted, set these to
-Lines 73-74 - the title and subtitle again
 ```
 {
 north: 90,
@@ -16,12 +16,13 @@ east: 180,
 west: -180
 }
 ```
-Line 17 - maxZoom - the maximum allowed zoom
-Line 18 - minZoom - the minimum allowed zoom
-Line 19 - startCoords - a Lat/Long array of the starting location
-Line 20 - startZomo - the starting zoom level
+Line 17 - maxZoom - the maximum allowed zoom  
+Line 18 - minZoom - the minimum allowed zoom  
+Line 19 - startCoords - a Lat/Long array of the starting location  
+Line 20 - startZomo - the starting zoom level  
+Lines 73-74 - the title and subtitle again  
 
-**php/loadImage.php**
+**php/loadImage.php**  
 Line 3 - Change the collectionAlias to the collection number of the server
 
 #### 2. Remove tiles code
