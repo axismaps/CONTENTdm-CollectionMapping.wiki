@@ -8,13 +8,13 @@ Line 29 - title and subtitle
 **js/init.js**   
 Line 9 - `collectionAlias` should be set to the collection number of the server - e.g. for the missionaries project, this number is _p15963coll18_.  
 Line 10 - `useTiles` - true/false - whether the project is using the historic tiles located in the `tiles/` folder.  
-Lines 13-16 - mapBounds - set the maximum mapBounds here. If the entire world is wanted, set these to
+Lines 13-16 - `mapBounds` - set the maximum mapBounds here. If the entire world is wanted, set these to
 ```
 {
-north: 90,
-south: -90,
-east: 180,
-west: -180
+  north: 90,
+  south: -90,
+  east: 180,
+  west: -180
 }
 ```
 Line 18 - `maxZoom` - the maximum allowed zoom  
