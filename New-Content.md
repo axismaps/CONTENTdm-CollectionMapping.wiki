@@ -25,7 +25,7 @@ Line 21 - startZoom - the starting zoom level
 **php/loadImage.php**  
 Line 3 - Change the collectionAlias to the collection number of the server
 
-#### 2. Remove tiles folder
+#### 2. Remove tiles folder (optional)
 If the new project is not using tiles, delete the folder as it isn't needed. Make sure to set `useTiles` in the `init.js` file to `false` (covered above).
 
 #### 3. Delete contents of php/cache folder
