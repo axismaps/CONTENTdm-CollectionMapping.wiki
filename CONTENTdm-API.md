@@ -22,3 +22,6 @@ https://server15963.contentdm.oclc.org/dmwebservices/index.php?q=dmQuery/p15963c
 This one loads in date and location as well.
 
 ## Getting Images
+http://cdm15963.contentdm.oclc.org/utils/ajaxhelper/?CISOROOT=p15963coll18&CISOPTR=10&action=2&DMSCALE=25
+
+This loads a picture at scale of 25%.
