@@ -48,3 +48,6 @@ Delete the contents of `csv/locations.csv`. Leave the first line as `name,lat,ln
 
 #### 7. Write new reports
 Delete the contents of `csv/reports.csv` and input any new ones for the new project. Leave the first line as `Title,Description,Author,CoverImage,Documents`.
+
+#### 8. Change icons
+Update the icons in `csv/icons.csv` with appropriate icons from [Font Awesome](http://fontawesome.io/icons/). The first column should match the category name.
