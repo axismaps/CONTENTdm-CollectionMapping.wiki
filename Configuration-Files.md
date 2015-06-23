@@ -5,3 +5,4 @@ All the editable configurations are located in the `csv` folder.
 3. `icons.csv` - List of formats with their associated FontAwesome icon  
 4. `locations.csv` - List of known locations and their associated latitude and longitude.   
 5. `reports.csv` - List of reports. `Documents` are a semi-colon separated list of timeline entries.   
+6. `field_mapping.csv` - A one to one mapping configuration file to match the server names with names the application is expecting. E.g. For the missionaries project, the server has `datea` and the application is expecting `date`.
